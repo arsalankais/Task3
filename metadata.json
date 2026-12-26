@@ -1,0 +1,6 @@
+{
+  "name": "FORM & FUNCTION | Interior Design Studio",
+  "description": "Contemporary interior design studio specializing in thoughtful residential and commercial interiors, space planning, custom furniture, and timeless aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

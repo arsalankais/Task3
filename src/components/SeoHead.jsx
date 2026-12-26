@@ -1,0 +1,21 @@
+import { useEffect } from 'react';
+
+export function SeoHead({ title, description }) {
+  useEffect(() => {
+    document.title = title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && description) {
+      metaDesc.setAttribute('content', description);
+    }
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) {
+      ogTitle.setAttribute('content', title);
+    }
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc && description) {
+      ogDesc.setAttribute('content', description);
+    }
+  }, [title, description]);
+
+  return null;
+}
